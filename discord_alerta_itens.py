@@ -41,4 +41,6 @@ def home():
 
 # Executa o Flask no Render
 if __name__ == "__main__":
-    app.run(host="0.0.0.0", port=PORT)
+    PORT = 5000  # Garante a porta correta
+    print(f"Servidor rodando em http://127.0.0.1:{PORT}")
+    app.run(host="127.0.0.1", port=PORT)
