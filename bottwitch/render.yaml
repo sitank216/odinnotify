@@ -1,0 +1,7 @@
+services:
+  - name: alerta_discord
+    type: web
+    env: python
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "python discord_alerta_itens.py"
+    port: 5000
